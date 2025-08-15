@@ -1,0 +1,90 @@
+[
+    {
+        "departamentoNumero": "",
+        "habitante": {
+            "nombreCompleto": "",
+            "numeroTelefono": "",
+            "edad": 0
+        }
+    },
+    {
+        "departamentoNumero": "1A",
+        "habitante": {
+            "nombreCompleto": "Samus Aran",
+            "numeroTelefono": "5511223344",
+            "edad": 20
+        }
+    },
+    {
+        "departamentoNumero": "3B",
+        "habitante": {
+            "nombreCompleto": "Hypatia Alejandra",
+            "numeroTelefono": "5522335566",
+            "edad": 60
+        }
+    },
+    {
+        "departamentoNumero": "4B",
+        "habitante": {
+            "nombreCompleto": "Marie Curie",
+            "numeroTelefono": "5588997744",
+            "edad": 66
+        }
+    },
+    {
+        "departamentoNumero": "5B",
+        "habitante": {
+            "nombreCompleto": "Margaret Hamilton",
+            "numeroTelefono": "5599887744",
+            "edad": 88
+        }
+    },
+    {
+        "departamentoNumero": "2A",
+        "habitante": {
+            "nombreCompleto": "Solovino Torres",
+            "numeroTelefono": "5522334455",
+            "edad": 25
+        }
+    },
+    {
+        "departamentoNumero": "3A",
+        "habitante": {
+            "nombreCompleto": "Gabe Newell",
+            "numeroTelefono": "5533445566",
+            "edad": 62
+        }
+    },
+    {
+        "departamentoNumero": "4A",
+        "habitante": {
+            "nombreCompleto": "Michi Guerrero",
+            "numeroTelefono": "5511445566",
+            "edad": 30
+        }
+    },
+    {
+        "departamentoNumero": "5A",
+        "habitante": {
+            "nombreCompleto": "Monsieur Scargot",
+            "numeroTelefono": "5544556677",
+            "edad": 35
+        }
+    },
+    {
+        "departamentoNumero": "1B",
+        "habitante": {
+            "nombreCompleto": "Junio César",
+            "numeroTelefono": "5577889944",
+            "edad": 55
+        }
+    },
+    {
+        "departamentoNumero": "2B",
+        "habitante": {
+            "nombreCompleto": "NonNewtonian Snake",
+            "numeroTelefono": "5599887744",
+            "edad": 35
+        }
+    }
+]
